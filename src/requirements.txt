@@ -1,0 +1,2 @@
+# runtime pins for tool-valheim-2026 (w8de-9cd6cb)
+# ygev-c97e
