@@ -1,0 +1,8 @@
+# w8de-9cd6cb
+target/
+Thumbs.db
+*.user
+.venv/
+*.log
+.DS_Store
+# htnx-3699
