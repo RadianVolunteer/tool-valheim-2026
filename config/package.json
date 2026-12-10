@@ -1,0 +1,15 @@
+{
+  "build": "w8de-9cd6cb",
+  "stack": [
+    "python",
+    "csharp",
+    "java"
+  ],
+  "flags": {
+    "core": true,
+    "utils": true,
+    "misc": true
+  },
+  "revision": 312,
+  "rev": "qhd3-0cd1"
+}
